@@ -25,6 +25,8 @@ spec:
     value: quay.io/redhat-user-workloads-stage/mkosiarc-tenant/source-annotations-test-e562b:{{revision}}
   - name: dockerfile
     value: Dockerfile
+  - name: build-source-image
+    value: "true"
   pipelineSpec:
     description: |
       This pipeline is ideal for building container images from a Containerfile while reducing network traffic.
